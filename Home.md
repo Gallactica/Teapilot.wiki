@@ -1,1 +1,75 @@
-Welcome to the Teapilot wiki!
+## Методы
+
+* chat
+* client
+* container
+* container.info
+* [container.slot.click](https://github.com/Gallactica/Teapilot/wiki/Container)
+* flags
+* flags.set
+* player.chat
+* player.info
+* player.interact.attack
+* player.interact.attack.manual
+* player.interact.use
+* player.interact.use.manual
+* player.inventory
+* player.inventory.close
+* player.inventory.hand
+* player.inventory.hand.drop
+* player.inventory.hand.select
+* player.inventory.open
+* player.inventory.slot
+* player.look
+* player.look.target
+* player.movement
+* player.raycast
+* player.rotate
+* sidebar
+* teapilot
+* tooltip
+* visual.toast
+* world.block.area
+* world.block.get
+* world.block.raycast
+* world.entity.get
+
+## События
+
+* block_update
+* chat
+* connect
+* container_close
+* container_open
+* container_update
+* container_update_slot
+* container_update_transaction
+* disconnect
+* entity_despawn
+* entity_spawn
+* entity_update
+* fish_hook
+* overlay
+* particle
+* position
+* send_command
+* send_message
+* sound
+* tooltip
+* world_change
+
+## Флаги
+
+* DEBUG_PACKET_LOGGER
+* INTERCEPT_CHAT
+* INTERCEPT_ITEM_TOOLTIP
+* INTERCEPT_SEND_CHAT_COMMAND
+* INTERCEPT_SEND_CHAT_MESSAGE
+* PACKET_BLOCK_UPDATE
+* PACKET_CHAT
+* PACKET_CONTAINER
+* PACKET_ENTITY
+* PACKET_GPS
+* PACKET_OVERLAY
+* PACKET_PARTICLE
+* PACKET_SOUND
