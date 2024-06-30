@@ -1,3 +1,5 @@
+# 1.0.8
+
 ## Методы
 
 * chat
@@ -8,6 +10,7 @@
 * flags
 * flags.set
 * player.chat
+* player.entity.see
 * player.info
 * player.interact.attack
 * player.interact.attack.manual
@@ -26,13 +29,18 @@
 * player.raycast
 * player.rotate
 * sidebar
+* sign.edit
+* sign.finish
 * teapilot
 * tooltip
 * visual.toast
 * world.block.area
 * world.block.get
 * world.block.raycast
+* world.entity.area
 * world.entity.get
+* world.entity.raycast
+* world.raycast
 
 ## События
 
@@ -54,6 +62,8 @@
 * position
 * send_command
 * send_message
+* sign_close
+* sign_open
 * sound
 * tooltip
 * world_change
