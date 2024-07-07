@@ -5,17 +5,17 @@
 * chat
 * client
 * container
-* container.info
-* [container.slot.click](https://github.com/Gallactica/Teapilot/wiki/Container)
+* container.screen
+* container.slot.click
 * flags
 * flags.set
 * player.chat
 * player.entity.see
 * player.info
 * player.interact.attack
-* player.interact.attack.manual
+* player.interact.attack.unsafe
 * player.interact.use
-* player.interact.use.manual
+* player.interact.use.unsafe
 * player.inventory
 * player.inventory.close
 * player.inventory.hand
@@ -26,6 +26,10 @@
 * player.look
 * player.look.target
 * player.movement
+* player.movement.jumping
+* player.movement.sneaking
+* player.movement.sprinting
+* player.movement.walk
 * player.raycast
 * player.rotate
 * sidebar
@@ -33,6 +37,7 @@
 * sign.finish
 * teapilot
 * tooltip
+* visual.particle
 * visual.toast
 * world.block.area
 * world.block.get
@@ -65,12 +70,16 @@
 * sign_close
 * sign_open
 * sound
+* tick
 * tooltip
+* window_blur
+* window_focus
 * world_change
 
 ## Флаги
 
 * DEBUG_PACKET_LOGGER
+* EXPERIMENT_TEXT_SERIALIZATION
 * INTERCEPT_CHAT
 * INTERCEPT_ITEM_TOOLTIP
 * INTERCEPT_SEND_CHAT_COMMAND
@@ -83,3 +92,5 @@
 * PACKET_OVERLAY
 * PACKET_PARTICLE
 * PACKET_SOUND
+* PACKET_TICK
+* PILOT_CONTROL_ONL
