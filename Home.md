@@ -1,4 +1,4 @@
-# 1.1.0
+# 1.1.1
 
 ## Методы
 
@@ -10,6 +10,12 @@
 - container.slot.click
 - flags
 - flags.set
+- memory.delete
+- memory.get
+- memory.keys
+- memory.reset
+- memory.set
+- memory.size
 - player.chat
 - player.entity.see
 - player.info
@@ -65,7 +71,9 @@
 - entity_despawn
 - entity_spawn
 - entity_update
-- fish_hook
+- fishing_hook_despawn
+- fishing_hook_spawn
+- fishing_hook_update
 - function_key
 - look_aborted
 - look_reached
@@ -99,6 +107,7 @@
 - PACKET_CHAT
 - PACKET_CONTAINER
 - PACKET_ENTITY
+- PACKET_FISHING
 - PACKET_GPS
 - PACKET_OVERLAY
 - PACKET_PARTICLE
